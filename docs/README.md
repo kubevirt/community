@@ -3,6 +3,8 @@
 # Topics
 
 - [KubeVirt GitHub Org management](./automating-github-org-management.md)
+- Meetings
+    - [Meeting hosting guidelines, including the AI notetaker policy](./meeting-guidelines.md)
 - CI/CD
     - [Enabling automated merging with tide](./add-merge-automation-to-your-repository.md)
     - [Prow deployment](https://github.com/kubevirt/project-infra/blob/main/github/ci/prow-deploy/README.md)
