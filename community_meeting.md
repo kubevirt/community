@@ -15,6 +15,8 @@ At KubeVirt's present scale the community opts to host a weekly meetings for all
 
 * Meeting hosts: @ccallegar, @sgott
 
+* Meeting hosting guidelines, including the AI notetaker policy, are documented [here](docs/meeting-guidelines.md)
+
 * Transcription
   * On going meeting notes file: [here](https://docs.google.com/document/d/1xkhG--2btgqTfvGBGu5BxnsesfgeCniaQg3yoZdzWyg)
   * Community organizers will attempt to transcribe each topic in the agenda
