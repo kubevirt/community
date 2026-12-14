@@ -23,16 +23,16 @@ subprojects:
 
 #### Chairs
 - @pkenchap
-- @{vacant}
-- @{vacant}
+- @jcho02
+- @Sachin-Itagi
 
 #### Subproject leads
 ##### sig-buildsystem
 - @pkenchap
-- @{vacant}
-- @{vacant}
+- @jcho02
+- @Sachin-Itagi
 
 ##### sig-ci
 - @pkenchap
-- @{vacant}
-- @{vacant}
+- @jcho02
+- @Sachin-Itagi
