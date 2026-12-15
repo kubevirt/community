@@ -18,8 +18,8 @@ skipInactive:
     # skip KubeVirt org admins (security measure so that we don't lose GitHub org access)
     github:
     - brianmcarey
-    - davidvossel
     - dhiller
+    - dollierp
     - fabiand
     - rmohr
 
