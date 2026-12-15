@@ -1,5 +1,8 @@
 # skipInactive holds configurations for which github users
 # need not get checked, either per org or repos
+#
+# note: orgAdmins is not configured here on purpose, it is derived at
+# runtime from the admins of the org in the orgs file
 skipInactive:
 
   # kubevirt org
@@ -13,15 +16,6 @@ skipInactive:
     - openshift-ci-robot
     - openshift-merge-robot
     - thelinuxfoundation
-
-  - name: "orgAdmins"
-    # skip KubeVirt org admins (security measure so that we don't lose GitHub org access)
-    github:
-    - brianmcarey
-    - davidvossel
-    - dhiller
-    - fabiand
-    - rmohr
 
   - name: "invisibleContributions"
     # skip users with invisible contributions (i.e. OSPO, KubeVirt community manager etc)
