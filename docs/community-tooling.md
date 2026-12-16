@@ -1,6 +1,6 @@
 # Community Repository Tooling
 
-This guide covers the tools used to maintain this repository's SIG and alumni
+This guide covers the tools used to maintain this repository's SIG and alumni[^1]
 documentation. For project governance and membership policies, see the
 [repository overview](../README.md). Review the [AI Contribution Policy](../ai-contribution-policy.md)
 when submitting AI-assisted contributions.
@@ -12,7 +12,7 @@ when submitting AI-assisted contributions.
 - `validators/` contains Go tools for validating community configuration.
 - `pkg/` contains shared Go libraries for these tools.
 - `sigs.yaml` defines SIGs, chairs, meetings, and subprojects.
-- `alumni.yaml` tracks alumni and emeritus members.
+- `alumni.yaml` tracks alumni[^1] members.
 
 ## Validate and Generate
 
@@ -84,3 +84,10 @@ pre-commit run --files docs/community-tooling.md
 
 Replace the example path with the files you changed. The configuration is the
 source of truth for hook versions and file selection.
+
+[^1]: **Alumni** is membership-scoped and means "Left the project" - you become an alumnus when the quarterly Prow job
+removes you from the **GitHub org** after 12 months of no contributions. It's role-agnostic - most entries were never
+chairs or approvers, just contributors who went quiet. **Emeritus** is role-scoped and means "Formerly held this
+specific role". The status is recorded per group (`emeritus_leads` in
+`sigs.yaml`, `emeritus_approvers` in OWNERS), so one person can be emeritus in sig-ci while still chairing something
+else.
