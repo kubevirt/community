@@ -110,6 +110,27 @@ func (c *contributionReportConfig) ShouldSkip(org, repo, userName string) (bool,
 	return false, ""
 }
 
+const orgAdminsSkipConfigName = "orgAdmins"
+
+// setOrgAdmins injects the given org admins as the skipInactive orgAdmins
+// entry for the given org, replacing a stale orgAdmins entry from the config
+// (if any) so that the skip list cannot drift from the live orgs.yaml admins.
+// The entry is appended after the config entries so that existing entries
+// like bots keep precedence when resolving the skip reason.
+func (c *contributionReportConfig) setOrgAdmins(org string, admins []string) {
+	configs := c.SkipInactive[org]
+	filtered := make([]skipInactiveCheckConfig, 0, len(configs)+1)
+	for _, config := range configs {
+		if config.Name != orgAdminsSkipConfigName {
+			filtered = append(filtered, config)
+		}
+	}
+	c.SkipInactive[org] = append(filtered, skipInactiveCheckConfig{
+		Name:   orgAdminsSkipConfigName,
+		Github: admins,
+	})
+}
+
 var (
 	//go:embed default-config.yaml
 	defaultConfigContent []byte
@@ -219,7 +240,12 @@ func (g *communityReportGenerator) determineReporterAndUserNames() {
 		if err != nil {
 			log.Fatalf("invalid arguments: %v", err)
 		}
-		g.userNames = orgsYAML.Orgs[g.contributionReportOpts.Org].Members
+		orgConfig := orgsYAML.Orgs[g.contributionReportOpts.Org]
+		g.userNames = orgUsersToCheck(orgConfig)
+		// skip org admins as a security measure so that we don't lose GitHub
+		// org access; the list is derived live from the orgs file instead of
+		// the default config, so it cannot go stale
+		defaultConfig.setOrgAdmins(g.contributionReportOpts.Org, orgConfig.Admins)
 	}
 }
 
@@ -235,6 +261,16 @@ func uniq(elements ...[]string) []string {
 		uniqueValues = append(uniqueValues, uniqueValue)
 	}
 	return uniqueValues
+}
+
+// orgUsersToCheck returns the deduplicated, sorted union of the org's members
+// and admins. Admins are not part of the members list in the orgs file, but
+// they are subject to the skipInactive evaluation and therefore need to get
+// checked too.
+func orgUsersToCheck(org orgs.Org) []string {
+	users := uniq(org.Members, org.Admins)
+	sort.Strings(users)
+	return users
 }
 
 func (g *communityReportGenerator) generateReportPerUser() {

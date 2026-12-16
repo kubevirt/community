@@ -9,7 +9,7 @@ This tool was built with the focus on helping guide decisions for community admi
 
 There are three flags that are complementary to each other when using the tool:
 * `--username`: the username to check for contributions. This is the most basic use case - checking the contributions of a single user
-* `--orgs-file-path`: file path to the orgs.yaml file, which defines the organization structure (see [peribolos] from Kubernetes). This checks the contributions of all organization members defined in target organization.
+* `--orgs-file-path`: file path to the orgs.yaml file, which defines the organization structure (see [peribolos] from Kubernetes). This checks the contributions of all organization members and admins defined in target organization.
 * `--owners-file-path`: file path to an [OWNERS] file that we want to check reviewers and approvers from, possibly accompanied by `--owners-aliases-file-path` to make given aliases resolvable
 
 The flags `--org` and `--repo` then target what contributions to check, where omitting `--repo` will generate a report over contributions for the org vs. contributions in a given repository. 
@@ -117,6 +117,8 @@ issuesCreated:
 
 The orgs-file-path check is targeted to produce machine consumable output for later consumption by other processes. Therefore the flag `--report-output-file-path` is used to write the report output file and consume the `.report.inactiveUsers` yaml element.
 
+The check evaluates the union of the org's members and admins from the orgs file. Org admins are always skipped from the inactivity evaluation (reason: `orgAdmins`); their list is not maintained in the [default config](default-config.yaml) but derived at runtime from the orgs file's `admins`, so it cannot drift from the actual org admins.
+
 ```bash
 $ go run ./generators/cmd/contributions \
     --github-token /path/to/oauth \
@@ -155,7 +157,7 @@ reportOptions:
     reportAll: false
     reportOutputFilePath: /tmp/contributions-report.yaml
     ownersAliasesFilePath: ""
-reportConfig: # see default-config.yaml
+reportConfig: # see default-config.yaml; orgAdmins is derived at runtime from the orgs file
     skipInactive:
         kubevirt:
             - name: bots
@@ -183,6 +185,11 @@ result:
         invisibleContributions:
             - aburdenthehand
             - jberkus
+        orgAdmins:
+            - dhiller
+            - dollierp
+            - fabiand
+            - rmohr
 log:
     - |
       activity log:
