@@ -365,6 +365,12 @@ sigs:
             - github: pkenchap
               name: Punith Kenchappa
               company: IBM
+            - github: jcho02
+              name: Jason Cho
+              company: IBM
+            - github: Sachin-Itagi
+              name: Sachin Itagi
+              company: IBM
     - name: KubeVirt CI Operations Group
       dir: sig-ci
       mission_statement: |
@@ -446,6 +452,12 @@ sigs:
             - github: pkenchap
               name: Punith Kenchappa
               company: IBM
+            - github: jcho02
+              name: Jason Cho
+              company: IBM
+            - github: Sachin-Itagi
+              name: Sachin Itagi
+              company: IBM
 workinggroups:
     - name: S390x architecture working group
       dir: wg-arch-s390x
@@ -495,6 +507,12 @@ workinggroups:
         chairs:
             - github: pkenchap
               name: Punith Kenchappa
+              company: IBM
+            - github: jcho02
+              name: Jason Cho
+              company: IBM
+            - github: Sachin-Itagi
+              name: Sachin Itagi
               company: IBM
     - name: Accelerated Infrastructure Enablement
       dir: wg-aie
