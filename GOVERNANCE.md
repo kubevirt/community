@@ -76,6 +76,25 @@ A candidate must be proposed by an existing maintainer by filing an PR in the
 A simple majority vote of +1s from existing maintainers approves the application. 
 Approved maintainers will be added to the [private maintainer mailing list](mailto:cncf-kubevirt-maintainers@lists.cncf.io).
 
+#### Cultivating maintainer diversity
+
+Over the next year, project maintainers aim to help qualified SIG and WG
+chairs from organizations not yet represented among project maintainers
+prepare for the role. Use [sigs.yaml](sigs.yaml) and
+[MAINTAINERS.md](MAINTAINERS.md) to identify opportunities, relying only on
+affiliations that contributors have chosen to share. Invite interested chairs
+to take part; do not assume that someone wants to become a maintainer.
+
+Pair each interested chair with a willing project maintainer. Together they
+can agree on ways to practice the role, such as coordinating work across
+groups or helping contributors through the review process. When the chair
+and mentor agree that the chair is ready, the existing nomination criteria,
+pull request, and majority vote above still apply.
+
+After one year, maintainers should review outreach, mentorship, and any
+nominations, then decide what to continue or adjust. This is a non-blocking
+goal, not a quota or a requirement to appoint anyone.
+
 ### Meetings
 
 Time zones permitting, maintainers are expected to participate in the weekly public
