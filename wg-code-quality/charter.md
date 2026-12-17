@@ -81,9 +81,7 @@ The working group disbands when the chairs agree, by the decision process above,
 
 ## Meeting Mechanics
 
-* Where: Zoom meeting ID 93168599900
-  * Link to join is [here](https://zoom.us/j/93168599900)
-* When: Thursday at 09:00 UTC, every two weeks. See the [KubeVirt calendar](https://calendar.google.com/calendar/embed?src=kubevirt@cncf.io).
+* The schedule and join link come from [sigs.yaml] and are shown in the [SIG list](../sig-list.md). See the [KubeVirt calendar](https://calendar.google.com/calendar/embed?src=kubevirt@cncf.io) for individual meeting dates.
 * [Meeting minutes](https://docs.google.com/document/d/1okUpVvBkzpocnJrIDnSRhDyTJJoM8v6qWqhgGRWu3bQ/edit) are sent to the kubevirt-dev mailing list:
   * mail-to: kubevirt-dev@googlegroups.com
   * Subject: [WG-code-quality] Meeting Notes <DATE>

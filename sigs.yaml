@@ -533,10 +533,10 @@ workinggroups:
       meetings:
         - description: KubeVirt Code-Quality Working Group meeting
           day: Thu
-          time: "09:00"
+          time: "10:00"
           tz: UTC
           frequency: biweekly
-          url: https://zoom.us/j/93168599900
+          url: https://zoom-lfx.platform.linuxfoundation.org/meeting/99925924896?password=02cd28e4-6095-4db1-9181-e33c04d797f9
           archive_url: https://docs.google.com/document/d/1okUpVvBkzpocnJrIDnSRhDyTJJoM8v6qWqhgGRWu3bQ/edit
       contact:
         slack: kubevirt-dev
