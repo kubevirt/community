@@ -154,8 +154,11 @@ sigs:
           time: 1:00 PM
           tz: UTC
           frequency: bimonthly
-          url: https://zoom.us/j/97050528531
+          url: https://zoom-lfx.platform.linuxfoundation.org/meeting/97293458145?password=f82d4bd7-9ead-4c81-9713-b66fc94b826e
           archive_url: https://docs.google.com/document/d/1mqJMjzT1biCpImEvi76DCMZxv-DwxGYLiPRLcR6CWpE/edit?tab=t.0
+      contact:
+        slack: https://kubernetes.slack.com/archives/C0163DT0R8X
+        mailing_list: https://groups.google.com/forum/#!forum/kubevirt-dev
       subprojects:
         - name: containerized-data-importer
           owners:
@@ -518,8 +521,11 @@ workinggroups:
           time: "15:00"
           tz: UTC
           frequency: fortnightly
-          url: https://zoom.us/j/92261532235
+          url: https://zoom-lfx.platform.linuxfoundation.org/meeting/98466361192?password=8b5bb80a-9770-4d90-87e7-c6addb598c7f
           archive_url: https://docs.google.com/document/d/1Tz7GubzbSOliRv2kFXamVhV66v1Wo9HH9hwwRQVYrDk
+      contact:
+        slack: https://kubernetes.slack.com/archives/C0163DT0R8X
+        mailing_list: https://groups.google.com/forum/#!forum/kubevirt-dev
     - name: Code-Quality Working Group
       dir: wg-code-quality
       mission_statement: |

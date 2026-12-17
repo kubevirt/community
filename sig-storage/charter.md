@@ -48,10 +48,17 @@ This sig follows the Roles and Organization Management outlined in [OARP]
 * Welcome new contributors
 * Resolve conflicts
 
+## Communication
+
+Contact the SIG through the public KubeVirt community channels:
+
+* [#kubevirt-dev on Kubernetes Slack](https://kubernetes.slack.com/archives/C0163DT0R8X)
+* [kubevirt-dev mailing list](https://groups.google.com/forum/#!forum/kubevirt-dev)
+
 ## Meeting Mechanics
 
-* Where: Zoom meeting ID: 97050528531
-  * Link to join is [here](https://zoom.us/j/97050528531)
+* Where: LFX meeting
+  * Link to join is [here](https://zoom-lfx.platform.linuxfoundation.org/meeting/97293458145?password=f82d4bd7-9ead-4c81-9713-b66fc94b826e)
 
 * When: Starting Monday, 5 Dec 2022 @ 14:00 CET/CEST (08:00 EST/EDT) and repeating every two weeks.  See the [KubeVirt calendar here](https://calendar.google.com/calendar/embed?src=kubevirt@cncf.io)
 
