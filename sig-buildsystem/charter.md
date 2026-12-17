@@ -47,6 +47,18 @@ Fixing or debugging failing tests in general,  fixing code issues, i.e. flaky te
 
 Also fixing general prow issues, that is the [KubeVirt CI operations group] responsibility.
 
+## Communication
+
+Contact the SIG through the public KubeVirt community channels:
+
+* [#kubevirt-dev on Kubernetes Slack](https://kubernetes.slack.com/archives/C0163DT0R8X)
+* [kubevirt-dev mailing list](https://groups.google.com/forum/#!forum/kubevirt-dev)
+
+## Meetings
+
+The SIG does not currently have a recurring meeting scheduled.
+Use the public channels above to discuss buildsystem topics or propose a meeting.
+
 ## Roles and Organization Management
 
 This sig follows the Roles and Organization Management outlined in [OARP]
