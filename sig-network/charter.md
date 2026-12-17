@@ -31,6 +31,21 @@ Some notable examples of areas owned by SIG Network:
 - Node networking, it may be managed by [kubernetes-nmstate](https://github.com/nmstate/kubernetes-nmstate).
 - Host to Pod connectivity configuration, it is managed by external CNIs.
 
+## Communication
+
+Contact the SIG through the public KubeVirt community channels:
+
+* [#kubevirt-dev on Kubernetes Slack](https://kubernetes.slack.com/archives/C0163DT0R8X)
+* [kubevirt-dev mailing list](https://groups.google.com/forum/#!forum/kubevirt-dev)
+
+## Meetings
+
+The SIG meets every two weeks on Monday at 12:00 UTC.
+The meeting is on the [KubeVirt calendar](https://calendar.google.com/calendar/embed?src=kubevirt@cncf.io).
+
+* [Join the meeting](https://zoom-lfx.platform.linuxfoundation.org/meeting/96092099513?password=94f151b4-e6f1-45f7-9fc2-a0d332e6d9ea)
+* [Agenda and meeting notes](https://docs.google.com/document/d/1HGr9mnr86GEgReqAAkoCnc90no87ReK5gppAR7eme6E/edit)
+
 ## Roles and Organization Management
 
 This sig adheres to the Roles and Organization Management outlined in [OARP]
